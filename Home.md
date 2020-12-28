@@ -14,12 +14,11 @@
  ###  3. Now you have to upload your Name , Username, per week hours as well as Roles(what's doing right now).....
 ![image_2020_12_28T06_43_01_156Z](https://user-images.githubusercontent.com/29801306/103199318-6c479d80-490c-11eb-93b9-490b56acf3f7.png)
 
-###  4. After uploading your details u can click the Start button to start your timer.....Now your time and work is monitor by this app... 
+###  4. After uploading your details u can click Employee track panel exist on the left side and then click the Start button to start your timer.....Now your time and work is monitoring by this app... 
 ![image_2020_12_28T06_43_38_097Z](https://user-images.githubusercontent.com/29801306/103199944-e3316600-490d-11eb-85d9-6d3f8bbb5b7b.png)
 
-###  5. After your working time is finished u can end the monitoring and timer by click this option named "End" : 
+###  5. After your working time is finished u can end the monitoring and timer by click the option named "End" : 
 ![image_2020_12_28T06_44_42_063Z](https://user-images.githubusercontent.com/29801306/103200328-d95c3280-490e-11eb-91c9-01d1d8f23059.png)
 
 ###  6. Now u can check your weekly performance summary by click the option on left side named "Weekly Employee Summary" 
-![image_2020_12_28T06_40_15_012Z](https://user-images.githubusercontent.com/29801306/103200596-93ec3500-490f-11eb-95af-0244f671a2dd.png)
 
