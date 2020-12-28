@@ -20,5 +20,6 @@
 ###  5. After your working time is finished u can end the monitoring and timer by click this option named "End" : 
 ![image_2020_12_28T06_44_42_063Z](https://user-images.githubusercontent.com/29801306/103200328-d95c3280-490e-11eb-91c9-01d1d8f23059.png)
 
-###  6. 
+###  6. Now u can check your weekly performance summary by click the option on left side named "Weekly Employee Summary" 
+![image_2020_12_28T06_40_15_012Z](https://user-images.githubusercontent.com/29801306/103200596-93ec3500-490f-11eb-95af-0244f671a2dd.png)
 
