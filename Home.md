@@ -21,4 +21,6 @@
 ![image_2020_12_28T06_44_42_063Z](https://user-images.githubusercontent.com/29801306/103200328-d95c3280-490e-11eb-91c9-01d1d8f23059.png)
 
 ###  6. Now u can check your weekly performance summary by click the option on left side named "Weekly Employee Summary" 
+![image_2020_12_28T06_45_35_475Z](https://user-images.githubusercontent.com/29801306/103201088-cf3b3380-4910-11eb-8e3e-efd6c5d0e6fc.png)
+
 
