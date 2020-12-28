@@ -13,3 +13,10 @@
 
  ###  3. Now you have to upload your Name , Username, per week hours as well as Roles(what's doing right now).....
 ![image_2020_12_28T06_43_01_156Z](https://user-images.githubusercontent.com/29801306/103199318-6c479d80-490c-11eb-93b9-490b56acf3f7.png)
+
+###  4. After uploading your details u can click the Start button to start your timer.....Now your time and work is monitor by this app... 
+![image_2020_12_28T06_43_38_097Z](https://user-images.githubusercontent.com/29801306/103199944-e3316600-490d-11eb-85d9-6d3f8bbb5b7b.png)
+
+###  5. A
+
+
