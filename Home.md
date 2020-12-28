@@ -11,4 +11,5 @@
 ###  2. After login... you have to click the option named "New" on the top front of toolbar ...
 ![image_2020_12_28T06_41_59_141Z](https://user-images.githubusercontent.com/29801306/103198983-892fa100-490b-11eb-9953-d5f4af3a0c82.png)
 
- ###  3. F
+ ###  3. Now you have to upload your Name , Username, per week hours as well as Roles(what's doing right now).....
+![image_2020_12_28T06_43_01_156Z](https://user-images.githubusercontent.com/29801306/103199318-6c479d80-490c-11eb-93b9-490b56acf3f7.png)
